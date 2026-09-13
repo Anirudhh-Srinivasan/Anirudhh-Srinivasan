@@ -1,13 +1,3 @@
-<div align="center">
-
-```
- █████╗ ███╗   ██╗██╗██████╗ ██╗   ██╗██████╗ ██╗  ██╗██╗  ██╗
-██╔══██╗████╗  ██║██║██╔══██╗██║   ██║██╔══██╗██║  ██║██║  ██║
-███████║██╔██╗ ██║██║██████╔╝██║   ██║██║  ██║███████║███████║
-██╔══██║██║╚██╗██║██║██╔══██╗██║   ██║██║  ██║██╔══██║██╔══██║
-██║  ██║██║ ╚████║██║██║  ██║╚██████╔╝██████╔╝██║  ██║██║  ██║
-╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝╚═╝  ╚═╝ ╚═════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝
-```
 
 </div>
 
@@ -44,25 +34,36 @@ fn main() {
 
 <br/>
 
-**// projects**
+**// flagship projects**
 
 <br/>
 
-&nbsp;&nbsp;`01` &nbsp; **[CivicChain](https://github.com/Anirudhh-Srinivasan/civicchain_CK)**
+&nbsp;&nbsp;`01` &nbsp; **Drift-Aware NIDS** *(research paper, in progress)*
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Adaptive retraining for streaming network intrusion detection — drift-type
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;classifier picks between full retrain, partial update, or cached model reuse.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Built on CICIDS2017.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Python` `ML` `Research`
+
+<br/>
+
+&nbsp;&nbsp;`02` &nbsp; **[CivicChain](https://github.com/Anirudhh-Srinivasan/civicchain_CK)**
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Civic complaint + contractor bidding on Solana. Complaints filed on-chain, contractors bid
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;via escrow vault PDAs, Groq/Llama handles AI routing and summarization end-to-end.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;via escrow vault PDAs, Qwen handles AI verification end-to-end.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Anchor` `Rust` `FastAPI` `React` `Groq` `Solana`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Anchor` `Rust` `FastAPI` `React` `Solana`
 
 <br/>
 
-&nbsp;&nbsp;`02` &nbsp; **[Stock Simulator](https://github.com/Anirudhh-Srinivasan/stock-simulator)**
+&nbsp;&nbsp;`03` &nbsp; **[Qchain](https://github.com/Anirudhh-Srinivasan/Qchain)**
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Real-time stock market simulator — portfolio tracking, live price feeds, full trade history.
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Built to understand how markets move by building one from scratch.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Quantum-inspired cyber threat detection — teleportation-based Quantum Digital
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Signature simulator with attack simulation and statistical detection. Built
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;for SIH26141, no AI/ML allowed.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`JavaScript` `React` `REST APIs`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`Qiskit` `FastAPI` `Quantum`
 
 <br/>
 
