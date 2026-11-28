@@ -194,32 +194,28 @@ A blockchain-based civic platform exploring complaint resolution, contractor bid
 </td>
 <td width="50%" valign="top">
 
-<h3>06. TESSA</h3>
+<td width="50%" valign="top">
 
-<a href="https://github.com/Anirudhh-Srinivasan/TESSA">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:312e81,100:6d28d9&text=TESSA&fontColor=ffffff&fontSize=28&fontAlignY=55"/>
+<h3>06. DOCBOT</h3>
+
+<a href="https://github.com/Anirudhh-Srinivasan/Docbot">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:123456,100:2563eb&text=DOCBOT&fontColor=ffffff&fontSize=28&fontAlignY=55"/>
 </a>
 
-**An AI-powered front-desk assistant.**
+**An embeddable AI documentation assistant.**
 
-A conversational assistant prototype for hotel information, guest questions and policy-related queries.
+A RAG-powered support assistant that turns website documentation into conversational answers backed by cited sources.
 
-- Natural language guest interactions.
-- Context-aware responses.
-- Knowledge retrieval.
-- FastAPI backend and React interface.
+- PDF, Markdown, text and webpage ingestion.
+- Multi-tenant document indexing with ChromaDB.
+- Retrieval-grounded answers with source citations.
+- Embeddable JavaScript widget and FastAPI backend.
 
-`PYTHON` `FASTAPI` `LLMs` `REACT`
+`PYTHON` `FASTAPI` `RAG` `CHROMADB` `GROQ` `JAVASCRIPT`
 
-<a href="https://github.com/Anirudhh-Srinivasan/TESSA">EXPLORE REPOSITORY ↗</a>
+<a href="https://github.com/Anirudhh-Srinivasan/Docbot">EXPLORE REPOSITORY ↗</a>
 
 </td>
-</tr>
-</table>
-
----
-
-<div align="center">
 
 ### `03 / OPEN SOURCE`
 
