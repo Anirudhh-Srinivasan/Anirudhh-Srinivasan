@@ -194,8 +194,6 @@ A blockchain-based civic platform exploring complaint resolution, contractor bid
 </td>
 <td width="50%" valign="top">
 
-<td width="50%" valign="top">
-
 <h3>06. DOCBOT</h3>
 
 <a href="https://github.com/Anirudhh-Srinivasan/Docbot">
@@ -216,6 +214,8 @@ A RAG-powered support assistant that turns website documentation into conversati
 <a href="https://github.com/Anirudhh-Srinivasan/Docbot">EXPLORE REPOSITORY ↗</a>
 
 </td>
+</tr>
+</table>
 
 ### `03 / OPEN SOURCE`
 
